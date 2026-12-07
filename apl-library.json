@@ -1,0 +1,20 @@
+{
+  "name": "sentry_dramatiq",
+  "package": "sentry-dramatiq",
+  "version": "1.0.0",
+  "title": "مكتبة sentry_dramatiq — مكتبة sentry_dramatiq للغة APL للغة APL",
+  "description": "مكتبة sentry_dramatiq للغة APL. كلمات عربية للغة APL تلف حزمة sentry_dramatiq.",
+  "entry": "sentry_dramatiq_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sentry-dramatiq"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sentry_dramatiq"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sentry_dramatiq"
+}
