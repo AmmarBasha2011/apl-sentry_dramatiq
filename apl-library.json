@@ -2,7 +2,7 @@
   "name": "sentry_dramatiq",
   "package": "sentry-dramatiq",
   "version": "1.0.0",
-  "title": "مكتبة sentry_dramatiq — مكتبة sentry_dramatiq للغة APL للغة APL",
+  "title": "مكتبة sentry_dramatiq للغة APL",
   "description": "مكتبة sentry_dramatiq للغة APL. كلمات عربية للغة APL تلف حزمة sentry_dramatiq.",
   "entry": "sentry_dramatiq_funcs.py",
   "license": "PSF-2.0",
